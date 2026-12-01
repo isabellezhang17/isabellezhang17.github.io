@@ -4,9 +4,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Isabelle Zhang | Marketing Analytics</title>
+<meta name="description" content="Isabelle Zhang | Marketing Analytics, Market Research, Consumer Insights and Media Strategy">
+<title>Isabelle Zhang | Marketing Analytics & Consumer Insights</title>
+
 <style>
-* { box-sizing: border-box; scroll-behavior: smooth; }
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
   background: #0b1120;
@@ -14,6 +21,7 @@ body {
   font-family: Arial, sans-serif;
   line-height: 1.7;
 }
+
 nav {
   display: flex;
   justify-content: space-between;
@@ -21,54 +29,83 @@ nav {
   flex-wrap: wrap;
   padding: 22px 8%;
   border-bottom: 1px solid #243047;
+  background: rgba(11, 17, 32, 0.96);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(15px);
 }
+
 nav a {
   color: #cbd5e1;
   text-decoration: none;
-  margin-left: 20px;
+  margin-left: 24px;
   font-size: 14px;
+  transition: color 0.2s;
 }
+
+nav a:hover {
+  color: #60a5fa;
+}
+
 .logo {
   font-weight: bold;
   letter-spacing: 2px;
   color: #60a5fa;
 }
+
 section {
   padding: 70px 8%;
   max-width: 1400px;
   margin: auto;
+  scroll-margin-top: 90px;
 }
+
 .hero {
   padding-top: 110px;
   padding-bottom: 100px;
 }
+
 .eyebrow {
   color: #60a5fa;
   font-size: 13px;
   letter-spacing: 3px;
   text-transform: uppercase;
 }
+
 h1 {
   font-size: clamp(40px, 6vw, 76px);
   line-height: 1.12;
   letter-spacing: -2px;
   margin: 20px 0;
 }
+
 h2 {
   font-size: 34px;
+  line-height: 1.3;
   margin-bottom: 25px;
 }
+
+h3 {
+  line-height: 1.4;
+}
+
 .gradient {
   background: linear-gradient(90deg, #60a5fa, #a78bfa);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
-p { color: #94a3b8; }
+
+p {
+  color: #94a3b8;
+}
+
 .intro {
-  max-width: 720px;
+  max-width: 780px;
   font-size: 19px;
 }
+
 .btn {
   display: inline-block;
   padding: 13px 25px;
@@ -78,38 +115,77 @@ p { color: #94a3b8; }
   text-decoration: none;
   font-weight: bold;
   margin-top: 20px;
+  margin-right: 12px;
+  transition: 0.25s;
 }
+
+.btn:hover {
+  background: #93c5fd;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  display: inline-block;
+  padding: 12px 24px;
+  border: 1px solid #60a5fa;
+  color: #93c5fd;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 20px;
+  transition: 0.25s;
+}
+
+.btn-outline:hover {
+  background: #1e293b;
+}
+
 .metrics {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
+
 .metric {
   padding: 28px;
   border-top: 1px solid #334155;
 }
+
 .metric strong {
   font-size: 44px;
   color: #60a5fa;
 }
-.metric p { margin: 0; }
+
+.metric p {
+  margin: 0;
+}
+
 .grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 24px;
 }
+
 .card {
   background: #111c30;
   border: 1px solid #263650;
   padding: 32px;
   border-radius: 14px;
   transition: 0.25s;
+  min-width: 0;
 }
+
 .card:hover {
   transform: translateY(-5px);
   border-color: #60a5fa;
+  box-shadow: 0 10px 35px rgba(96, 165, 250, 0.08);
 }
-.card h3 { font-size: 23px; }
+
+.card h3 {
+  font-size: 23px;
+  margin-bottom: 15px;
+}
+
 .tag {
   display: inline-block;
   background: #1e293b;
@@ -117,13 +193,89 @@ p { color: #94a3b8; }
   padding: 5px 12px;
   border-radius: 20px;
   font-size: 12px;
-  margin: 4px;
+  margin: 4px 4px 4px 0;
 }
+
 .number {
   color: #60a5fa;
   font-size: 12px;
   letter-spacing: 2px;
 }
+
+.affiliation {
+  color: #93c5fd;
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 0;
+}
+
+.role {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.research-stat {
+  color: #60a5fa;
+  font-size: 32px;
+  font-weight: bold;
+  margin-top: 24px;
+  line-height: 1.3;
+}
+
+.stat-label {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-top: 5px;
+  margin-bottom: 20px;
+}
+
+.research-label {
+  color: #cbd5e1;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-weight: bold;
+  margin-top: 24px;
+  margin-bottom: 4px;
+}
+
+.research-text {
+  margin-top: 5px;
+  font-size: 15px;
+}
+
+.card-divider {
+  border: none;
+  border-top: 1px solid #263650;
+  margin: 24px 0 16px;
+}
+
+.education-item {
+  padding: 20px 0;
+  border-bottom: 1px solid #263650;
+}
+
+.education-item h3 {
+  margin: 0;
+  color: #e2e8f0;
+  font-size: 20px;
+}
+
+.education-item p {
+  margin: 5px 0;
+}
+
+.contact-link {
+  color: #93c5fd;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.contact-link:hover {
+  text-decoration: underline;
+}
+
 footer {
   text-align: center;
   border-top: 1px solid #243047;
@@ -131,173 +283,791 @@ footer {
   color: #64748b;
   font-size: 13px;
 }
+
 @media(max-width: 700px) {
-  .grid, .metrics { grid-template-columns: 1fr; }
-  nav { gap: 15px; }
-  nav a { margin-left: 0; margin-right: 12px; }
-  .hero { padding-top: 65px; }
+
+  .grid, .metrics {
+    grid-template-columns: 1fr;
+  }
+
+  nav {
+    gap: 15px;
+    padding: 18px 6%;
+  }
+
+  nav a {
+    display: inline-block;
+    margin-left: 0;
+    margin-right: 14px;
+    margin-bottom: 5px;
+  }
+
+  section {
+    padding: 45px 6%;
+    scroll-margin-top: 150px;
+  }
+
+  .hero {
+    padding-top: 65px;
+    padding-bottom: 60px;
+  }
+
+  .card {
+    padding: 24px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
 }
+
+@media(prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto;
+    transition: none !important;
+  }
+}
+
 </style>
 </head>
 
 <body>
 
+<!-- ================= NAVIGATION ================= -->
+
 <nav>
+
   <div class="logo">ISABELLE ZHANG</div>
+
   <div>
     <a href="#about">About</a>
     <a href="#work">Portfolio</a>
+    <a href="#research">Research</a>
     <a href="#skills">Skills</a>
     <a href="#contact">Contact</a>
   </div>
+
 </nav>
 
+
+<!-- ================= HOME ================= -->
+
 <section class="hero">
-  <div class="eyebrow">Marketing Analytics · Media · Technology</div>
-  <h1>Hi, I'm Isabelle.<br>
-    <span class="gradient">Turning data into impact.</span>
+
+  <div class="eyebrow">
+    Marketing Analytics · Media · Technology
+  </div>
+
+  <h1>
+    Hi, I'm Isabelle.<br>
+    <span class="gradient">
+      Turning data into impact.
+    </span>
   </h1>
+
   <p class="intro">
-    I'm a graduate student at Northwestern University's Medill
-    School, specializing in Integrated Marketing Communications.
-    I explore the intersection of data, media, technology,
-    and consumer behavior to solve real-world business challenges.
+    I'm a graduate student at Northwestern University's
+    Medill School, specializing in Integrated Marketing
+    Communications. I explore the intersection of data,
+    media, technology, and consumer behavior to solve
+    real-world business challenges.
   </p>
-  <a class="btn" href="#work">Explore My Work →</a>
+
+  <a class="btn" href="#work">
+    Explore My Work →
+  </a>
+
+  <a class="btn-outline" href="#research">
+    Explore My Research →
+  </a>
+
 </section>
+
+
+<!-- ================= RESEARCH EXPERIENCE IN NUMBERS ================= -->
 
 <section class="metrics">
+
   <div class="metric">
-    <strong>26%</strong>
-    <p>Sales Growth</p>
+    <strong>15</strong>
+    <p>Consumer Interviews</p>
+    <p>Entertainment audience research</p>
   </div>
+
   <div class="metric">
-    <strong>33%</strong>
-    <p>Website Traffic Growth</p>
+    <strong>20</strong>
+    <p>Creator Interviews</p>
+    <p>Influencer monetization research</p>
   </div>
+
   <div class="metric">
-    <strong>23%</strong>
-    <p>Online Engagement Growth</p>
+    <strong>4</strong>
+    <p>Academic Research Projects</p>
+    <p>Consumer behavior, media & technology</p>
   </div>
+
 </section>
+
+
+<!-- ================= ABOUT ME ================= -->
 
 <section id="about">
+
   <div class="eyebrow">01 / About Me</div>
-  <h2>Curious about people.<br>Passionate about data.</h2>
+
+  <h2>
+    Curious about people.<br>
+    Passionate about data.
+  </h2>
+
   <p class="intro">
-    My experience spans marketing analytics, retail media,
-    consumer research, social commerce, and digital advertising.
+    My experience spans marketing analytics, market research,
+    consumer insights, retail media, social commerce,
+    and digital advertising.
+  </p>
+
+  <p class="intro">
     I enjoy combining quantitative analysis with qualitative
-    insights to understand not only what consumers do,
+    research to understand not only what consumers do,
     but why they do it.
   </p>
+
   <p class="intro">
-    Through research, data visualization, and strategic storytelling,
-    I aim to translate complex information into actionable
-    business recommendations.
+    From conducting in-depth interviews and analyzing
+    consumer data to evaluating media performance,
+    I am passionate about translating research findings
+    into actionable business strategies.
   </p>
+
+  <h2 style="margin-top:50px;">Education</h2>
+
+  <div class="education-item">
+
+    <h3>Northwestern University</h3>
+
+    <p class="affiliation">
+      Medill School of Journalism, Media,
+      Integrated Marketing Communications
+    </p>
+
+    <p>
+      Master of Science in Integrated Marketing Communications
+    </p>
+
+    <p>Data Analytics & Media Concentration</p>
+
+    <p class="role">Expected December 2026</p>
+
+  </div>
+
+  <div class="education-item">
+
+    <h3>Duke University / Duke Kunshan University</h3>
+
+    <p>
+      Bachelor of Arts in Interdisciplinary Studies
+    </p>
+
+    <p>
+      Bachelor of Fine Arts in Media
+    </p>
+
+    <p class="role">Graduated May 2025</p>
+
+  </div>
+
 </section>
 
+
+<!-- ================= PORTFOLIO ================= -->
+
 <section id="work">
+
   <div class="eyebrow">02 / Selected Work</div>
+
   <h2>Featured Projects</h2>
+
+  <p class="intro">
+    Applying data analytics, consumer insights,
+    and media strategy to real-world business challenges.
+  </p>
 
   <div class="grid">
 
+
+    <!-- PROJECT 1 -->
+
     <article class="card">
-      <div class="number">01 — ANA × NORTHWESTERN</div>
+
+      <div class="number">
+        01 — ANA × NORTHWESTERN
+      </div>
+
       <h3>Retail Media Measurement & AI</h3>
+
       <p>
-        Investigating measurement challenges, incrementality,
-        standardization, and AI adoption across retail media networks.
-        Research informed by 14 interviews and 71 survey responses.
+        Investigating measurement challenges,
+        incrementality, standardization, and AI adoption
+        across retail media networks.
       </p>
+
+      <p>
+        Research informed by 14 industry interviews
+        and 71 survey responses.
+      </p>
+
       <span class="tag">Retail Media</span>
+      <span class="tag">Market Research</span>
       <span class="tag">AI</span>
       <span class="tag">Measurement</span>
+
     </article>
 
+
+    <!-- PROJECT 2 -->
+
     <article class="card">
-      <div class="number">02 — MEASURED WELLNESS</div>
+
+      <div class="number">
+        02 — MEASURED WELLNESS
+      </div>
+
       <h3>Consumer Insights & Media Strategy</h3>
+
       <p>
-        Understanding proactive health seekers through audience
-        segmentation, consumer behavior analysis, and media
-        consumption research.
+        Understanding proactive health seekers through
+        audience segmentation, consumer behavior analysis,
+        and media consumption research.
       </p>
+
+      <p>
+        Translating audience insights into targeted
+        media and messaging recommendations.
+      </p>
+
       <span class="tag">Consumer Insights</span>
       <span class="tag">MRI-Simmons</span>
+      <span class="tag">Segmentation</span>
       <span class="tag">Media Planning</span>
+
     </article>
 
+
+    <!-- PROJECT 3 -->
+
     <article class="card">
-      <div class="number">03 — SUBDUED</div>
+
+      <div class="number">
+        03 — SUBDUED
+      </div>
+
       <h3>Social Commerce Analytics</h3>
+
       <p>
-        Analyzing e-commerce performance and social media
-        engagement to identify opportunities for sales growth
-        and campaign optimization.
+        Analyzing e-commerce performance, purchase patterns,
+        and social media engagement to identify opportunities
+        for sales growth and campaign optimization.
       </p>
+
       <span class="tag">E-commerce</span>
       <span class="tag">Regression</span>
       <span class="tag">Paid Social</span>
+      <span class="tag">Consumer Behavior</span>
+
     </article>
 
+
+    <!-- PROJECT 4 -->
+
     <article class="card">
-      <div class="number">04 — MARKETING SCIENCE</div>
+
+      <div class="number">
+        04 — MARKETING SCIENCE
+      </div>
+
       <h3>Predictive Analytics & Modeling</h3>
+
       <p>
-        Applying statistical and machine learning techniques
-        to customer segmentation, acquisition, and
-        marketing effectiveness.
+        Applying statistical and machine learning
+        techniques to customer segmentation,
+        acquisition, and marketing effectiveness.
       </p>
+
       <span class="tag">R</span>
       <span class="tag">Uplift Modeling</span>
       <span class="tag">Clustering</span>
+      <span class="tag">Predictive Analytics</span>
+
     </article>
 
   </div>
+
 </section>
+
+
+<!-- ================= RESEARCH ================= -->
+
+<section id="research">
+
+  <div class="eyebrow">03 / Research</div>
+
+  <h2>Market Research & Consumer Insights</h2>
+
+  <p class="intro">
+    Understanding consumer motivations, emerging media
+    behaviors, and evolving market trends through
+    qualitative and quantitative research.
+  </p>
+
+  <div class="grid">
+
+
+    <!-- RESEARCH 1: SLEEP NO MORE -->
+
+    <article class="card">
+
+      <div class="number">
+        AUDIENCE & CONSUMER RESEARCH
+      </div>
+
+      <h3>
+        Consumer Decision-Making & Word-of-Mouth
+      </h3>
+
+      <p class="affiliation">
+        Northwestern Spiegel Research Center
+      </p>
+
+      <p class="role">
+        Principal Investigator
+        <br>Sep 2025 – Present
+      </p>
+
+      <div class="research-stat">15</div>
+
+      <p class="stat-label">
+        In-depth consumer interviews
+      </p>
+
+      <div class="research-label">
+        Research Focus
+      </div>
+
+      <p class="research-text">
+        Examining how social influence, electronic
+        word-of-mouth, and online fan communities
+        shape consumer perceptions, purchase decisions,
+        and repeat attendance in immersive entertainment,
+        using Sleep No More as a case study.
+      </p>
+
+      <div class="research-label">
+        Methodology
+      </div>
+
+      <p class="research-text">
+        In-depth interviews, qualitative analysis,
+        and consumer journey research.
+      </p>
+
+      <div class="research-label">
+        Key Insights & Business Implications
+      </div>
+
+      <p class="research-text">
+        Identified how fan-generated content positioned
+        the show as a must-see luxury experience in
+        New York City, driving FOMO, peer influence,
+        and repeat attendance.
+      </p>
+
+      <p class="research-text">
+        Synthesized findings into a white paper with
+        audience engagement and social media marketing
+        recommendations for theatre professionals.
+      </p>
+
+      <hr class="card-divider">
+
+      <span class="tag">Consumer Insights</span>
+      <span class="tag">Audience Research</span>
+      <span class="tag">In-depth Interviews</span>
+      <span class="tag">Consumer Journey</span>
+      <span class="tag">eWOM</span>
+
+    </article>
+
+
+    <!-- RESEARCH 2: AI CREATIVITY -->
+
+    <article class="card">
+
+      <div class="number">
+        AI & EMERGING TECHNOLOGY
+      </div>
+
+      <h3>
+        Perceptions of AI-Generated Creativity
+      </h3>
+
+      <p class="affiliation">
+        Northwestern University · OrgFutures Lab
+      </p>
+
+      <p class="role">
+        Research Assistant · Prof. Ignacio F. Cruz
+        <br>Sep 2025 – Present
+      </p>
+
+      <div class="research-stat">
+        Meta-Analysis
+      </div>
+
+      <p class="stat-label">
+        Quantitative research synthesis
+      </p>
+
+      <div class="research-label">
+        Research Focus
+      </div>
+
+      <p class="research-text">
+        Examining how people evaluate AI-generated,
+        human-generated, and human–AI collaborative
+        creative outputs across creative industries.
+      </p>
+
+      <div class="research-label">
+        Methodology
+      </div>
+
+      <p class="research-text">
+        Systematic literature search, research screening,
+        quantitative data coding, and iterative
+        codebook refinement.
+      </p>
+
+      <div class="research-label">
+        Business Implications
+      </div>
+
+      <p class="research-text">
+        The research has potential implications for
+        understanding audience perceptions of AI-generated
+        content and informing how brands incorporate
+        artificial intelligence into creative development
+        and marketing communications.
+      </p>
+
+      <hr class="card-divider">
+
+      <span class="tag">AI Perception</span>
+      <span class="tag">Secondary Research</span>
+      <span class="tag">Meta-Analysis</span>
+      <span class="tag">Data Coding</span>
+      <span class="tag">Emerging Technology</span>
+
+    </article>
+
+
+    <!-- RESEARCH 3: HEALTHCARE INFLUENCERS -->
+
+    <article class="card">
+
+      <div class="number">
+        SOCIAL MEDIA & HEALTHCARE
+      </div>
+
+      <h3>
+        Healthcare Influencers & Digital Credibility
+      </h3>
+
+      <p class="affiliation">
+        Northwestern University · OrgFutures Lab
+      </p>
+
+      <p class="role">
+        Research Assistant · Prof. Ignacio F. Cruz
+        <br>Sep 2025 – Present
+      </p>
+
+      <div class="research-stat">
+        Content Analysis
+      </div>
+
+      <p class="stat-label">
+        Short-form video research
+      </p>
+
+      <div class="research-label">
+        Research Focus
+      </div>
+
+      <p class="research-text">
+        Exploring how physician influencers communicate
+        professional expertise and authority through
+        short-form video content on TikTok.
+      </p>
+
+      <div class="research-label">
+        Methodology
+      </div>
+
+      <p class="research-text">
+        Social media data collection, systematic
+        content coding, and analysis of patterns
+        in professional communication.
+      </p>
+
+      <div class="research-label">
+        Business Implications
+      </div>
+
+      <p class="research-text">
+        The research offers a foundation for exploring
+        credible healthcare communication, creator
+        partnerships, and content strategies in
+        the digital healthcare market.
+      </p>
+
+      <hr class="card-divider">
+
+      <span class="tag">Social Media Research</span>
+      <span class="tag">Content Analysis</span>
+      <span class="tag">Influencer Marketing</span>
+      <span class="tag">Healthcare</span>
+      <span class="tag">Digital Credibility</span>
+
+    </article>
+
+
+    <!-- RESEARCH 4: CREATOR ECONOMY -->
+
+    <article class="card">
+
+      <div class="number">
+        INFLUENCER MARKETING & CREATOR ECONOMY
+      </div>
+
+      <h3>
+        Creator Monetization & Audience Relationships
+      </h3>
+
+      <p class="affiliation">
+        Duke Kunshan University
+      </p>
+
+      <p class="role">
+        Undergraduate Thesis
+        <br>Aug 2023 – May 2025
+      </p>
+
+      <div class="research-stat">20</div>
+
+      <p class="stat-label">
+        In-depth creator interviews
+      </p>
+
+      <div class="research-label">
+        Research Focus
+      </div>
+
+      <p class="research-text">
+        Investigating how feminist influencers on
+        Xiaohongshu navigate commercialization,
+        audience expectations, platform restrictions,
+        and personal values.
+      </p>
+
+      <div class="research-label">
+        Methodology
+      </div>
+
+      <p class="research-text">
+        In-depth interviews and qualitative transcript
+        analysis using NVivo.
+      </p>
+
+      <div class="research-label">
+        Key Insights & Business Implications
+      </div>
+
+      <p class="research-text">
+        Identified how creators balance monetization
+        with gender advocacy while navigating
+        algorithmic censorship and audience backlash.
+      </p>
+
+      <p class="research-text">
+        Findings offer implications for authentic
+        brand-creator partnerships, values-driven
+        marketing, and audience relationship management.
+      </p>
+
+      <hr class="card-divider">
+
+      <span class="tag">Influencer Marketing</span>
+      <span class="tag">Creator Economy</span>
+      <span class="tag">Qualitative Research</span>
+      <span class="tag">NVivo</span>
+      <span class="tag">Brand Partnerships</span>
+
+    </article>
+
+  </div>
+
+</section>
+
+
+<!-- ================= SKILLS ================= -->
 
 <section id="skills">
-  <div class="eyebrow">03 / Toolkit</div>
+
+  <div class="eyebrow">04 / Toolkit</div>
+
   <h2>Skills & Technologies</h2>
+
   <div class="grid">
+
+
     <div class="card">
-      <h3>Data & Analytics</h3>
-      <p>R · SQL · Tableau · Excel · SPSS</p>
-      <p>Regression · A/B Testing · Predictive Modeling</p>
+
+      <div class="number">01 — RESEARCH</div>
+
+      <h3>Market Research & Consumer Insights</h3>
+
+      <p>
+        Qualitative Research · Quantitative Research
+        · In-depth Interviews · Focus Groups
+      </p>
+
+      <p>
+        Survey Design · Content Analysis
+        · Secondary Research · Thematic Analysis
+      </p>
+
+      <span class="tag">Qualtrics</span>
+      <span class="tag">NVivo</span>
+      <span class="tag">MRI-Simmons</span>
+      <span class="tag">SPSS</span>
+
     </div>
+
+
     <div class="card">
-      <h3>Media & Marketing</h3>
-      <p>GA4 · Google Ads · Meta Ads · TikTok Ads</p>
-      <p>Retail Media · Campaign Measurement · Paid Media</p>
+
+      <div class="number">02 — ANALYTICS</div>
+
+      <h3>Data & Marketing Analytics</h3>
+
+      <p>
+        Regression · A/B Testing · Customer Segmentation
+        · Predictive Modeling
+      </p>
+
+      <p>
+        Data Cleaning · Statistical Analysis
+        · Data Visualization
+      </p>
+
+      <span class="tag">R</span>
+      <span class="tag">SQL</span>
+      <span class="tag">Tableau</span>
+      <span class="tag">Excel</span>
+
     </div>
+
+
     <div class="card">
-      <h3>Consumer Research</h3>
-      <p>Qualtrics · MRI-Simmons · NVivo</p>
-      <p>Surveys · Interviews · Segmentation</p>
+
+      <div class="number">03 — MEDIA</div>
+
+      <h3>Media & Digital Marketing</h3>
+
+      <p>
+        Retail Media · Campaign Measurement
+        · Paid Media · Social Commerce
+      </p>
+
+      <p>
+        Performance Analysis · Media Optimization
+        · Audience Targeting
+      </p>
+
+      <span class="tag">GA4</span>
+      <span class="tag">Google Ads</span>
+      <span class="tag">Meta Ads</span>
+      <span class="tag">TikTok Ads</span>
+
     </div>
+
+
     <div class="card">
+
+      <div class="number">04 — STRATEGY</div>
+
       <h3>Strategy & Storytelling</h3>
-      <p>Data Visualization · Consumer Insights</p>
-      <p>Marketing Strategy · Business Recommendations</p>
+
+      <p>
+        Consumer Journey Mapping · Marketing Strategy
+        · Audience Insights
+      </p>
+
+      <p>
+        Research Synthesis · Business Recommendations
+        · Strategic Presentations
+      </p>
+
+      <span class="tag">Data Storytelling</span>
+      <span class="tag">Consumer Strategy</span>
+      <span class="tag">Research Reporting</span>
+
     </div>
+
   </div>
+
 </section>
+
+
+<!-- ================= CONTACT ================= -->
 
 <section id="contact">
-  <div class="eyebrow">04 / Contact</div>
+
+  <div class="eyebrow">05 / Contact</div>
+
   <h2>Let's connect.</h2>
+
   <p class="intro">
-    I'm interested in opportunities in marketing analytics,
-    consumer insights, retail media, and advertising technology.
+    I'm interested in opportunities in market research,
+    consumer insights, marketing analytics, retail media,
+    and advertising technology.
   </p>
-  <p>Contact information coming soon.</p>
+
+  <p class="intro">
+    I would love to connect with people who are passionate
+    about understanding consumers, exploring emerging
+    technologies, and using data to drive meaningful
+    business decisions.
+  </p>
+
+  <p>
+    Contact information coming soon.
+  </p>
+
 </section>
 
+
+<!-- ================= FOOTER ================= -->
+
 <footer>
+
   © 2026 Isabelle Zhang
+
+  <br>
+
+  Marketing Analytics · Market Research · Consumer Insights
+
 </footer>
 
 </body>
