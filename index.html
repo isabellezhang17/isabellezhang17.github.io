@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Isabelle Zhang | Marketing Analytics</title>
+<style>
+* { box-sizing: border-box; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: #0b1120;
+  color: #e2e8f0;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 22px 8%;
+  border-bottom: 1px solid #243047;
+}
+nav a {
+  color: #cbd5e1;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+.logo {
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #60a5fa;
+}
+section {
+  padding: 70px 8%;
+  max-width: 1400px;
+  margin: auto;
+}
+.hero {
+  padding-top: 110px;
+  padding-bottom: 100px;
+}
+.eyebrow {
+  color: #60a5fa;
+  font-size: 13px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+h1 {
+  font-size: clamp(40px, 6vw, 76px);
+  line-height: 1.12;
+  letter-spacing: -2px;
+  margin: 20px 0;
+}
+h2 {
+  font-size: 34px;
+  margin-bottom: 25px;
+}
+.gradient {
+  background: linear-gradient(90deg, #60a5fa, #a78bfa);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+p { color: #94a3b8; }
+.intro {
+  max-width: 720px;
+  font-size: 19px;
+}
+.btn {
+  display: inline-block;
+  padding: 13px 25px;
+  background: #60a5fa;
+  color: #0b1120;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 20px;
+}
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.metric {
+  padding: 28px;
+  border-top: 1px solid #334155;
+}
+.metric strong {
+  font-size: 44px;
+  color: #60a5fa;
+}
+.metric p { margin: 0; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+.card {
+  background: #111c30;
+  border: 1px solid #263650;
+  padding: 32px;
+  border-radius: 14px;
+  transition: 0.25s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #60a5fa;
+}
+.card h3 { font-size: 23px; }
+.tag {
+  display: inline-block;
+  background: #1e293b;
+  color: #93c5fd;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin: 4px;
+}
+.number {
+  color: #60a5fa;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+footer {
+  text-align: center;
+  border-top: 1px solid #243047;
+  padding: 30px;
+  color: #64748b;
+  font-size: 13px;
+}
+@media(max-width: 700px) {
+  .grid, .metrics { grid-template-columns: 1fr; }
+  nav { gap: 15px; }
+  nav a { margin-left: 0; margin-right: 12px; }
+  .hero { padding-top: 65px; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">ISABELLE ZHANG</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#work">Portfolio</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="eyebrow">Marketing Analytics · Media · Technology</div>
+  <h1>Hi, I'm Isabelle.<br>
+    <span class="gradient">Turning data into impact.</span>
+  </h1>
+  <p class="intro">
+    I'm a graduate student at Northwestern University's Medill
+    School, specializing in Integrated Marketing Communications.
+    I explore the intersection of data, media, technology,
+    and consumer behavior to solve real-world business challenges.
+  </p>
+  <a class="btn" href="#work">Explore My Work →</a>
+</section>
+
+<section class="metrics">
+  <div class="metric">
+    <strong>26%</strong>
+    <p>Sales Growth</p>
+  </div>
+  <div class="metric">
+    <strong>33%</strong>
+    <p>Website Traffic Growth</p>
+  </div>
+  <div class="metric">
+    <strong>23%</strong>
+    <p>Online Engagement Growth</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="eyebrow">01 / About Me</div>
+  <h2>Curious about people.<br>Passionate about data.</h2>
+  <p class="intro">
+    My experience spans marketing analytics, retail media,
+    consumer research, social commerce, and digital advertising.
+    I enjoy combining quantitative analysis with qualitative
+    insights to understand not only what consumers do,
+    but why they do it.
+  </p>
+  <p class="intro">
+    Through research, data visualization, and strategic storytelling,
+    I aim to translate complex information into actionable
+    business recommendations.
+  </p>
+</section>
+
+<section id="work">
+  <div class="eyebrow">02 / Selected Work</div>
+  <h2>Featured Projects</h2>
+
+  <div class="grid">
+
+    <article class="card">
+      <div class="number">01 — ANA × NORTHWESTERN</div>
+      <h3>Retail Media Measurement & AI</h3>
+      <p>
+        Investigating measurement challenges, incrementality,
+        standardization, and AI adoption across retail media networks.
+        Research informed by 14 interviews and 71 survey responses.
+      </p>
+      <span class="tag">Retail Media</span>
+      <span class="tag">AI</span>
+      <span class="tag">Measurement</span>
+    </article>
+
+    <article class="card">
+      <div class="number">02 — MEASURED WELLNESS</div>
+      <h3>Consumer Insights & Media Strategy</h3>
+      <p>
+        Understanding proactive health seekers through audience
+        segmentation, consumer behavior analysis, and media
+        consumption research.
+      </p>
+      <span class="tag">Consumer Insights</span>
+      <span class="tag">MRI-Simmons</span>
+      <span class="tag">Media Planning</span>
+    </article>
+
+    <article class="card">
+      <div class="number">03 — SUBDUED</div>
+      <h3>Social Commerce Analytics</h3>
+      <p>
+        Analyzing e-commerce performance and social media
+        engagement to identify opportunities for sales growth
+        and campaign optimization.
+      </p>
+      <span class="tag">E-commerce</span>
+      <span class="tag">Regression</span>
+      <span class="tag">Paid Social</span>
+    </article>
+
+    <article class="card">
+      <div class="number">04 — MARKETING SCIENCE</div>
+      <h3>Predictive Analytics & Modeling</h3>
+      <p>
+        Applying statistical and machine learning techniques
+        to customer segmentation, acquisition, and
+        marketing effectiveness.
+      </p>
+      <span class="tag">R</span>
+      <span class="tag">Uplift Modeling</span>
+      <span class="tag">Clustering</span>
+    </article>
+
+  </div>
+</section>
+
+<section id="skills">
+  <div class="eyebrow">03 / Toolkit</div>
+  <h2>Skills & Technologies</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Data & Analytics</h3>
+      <p>R · SQL · Tableau · Excel · SPSS</p>
+      <p>Regression · A/B Testing · Predictive Modeling</p>
+    </div>
+    <div class="card">
+      <h3>Media & Marketing</h3>
+      <p>GA4 · Google Ads · Meta Ads · TikTok Ads</p>
+      <p>Retail Media · Campaign Measurement · Paid Media</p>
+    </div>
+    <div class="card">
+      <h3>Consumer Research</h3>
+      <p>Qualtrics · MRI-Simmons · NVivo</p>
+      <p>Surveys · Interviews · Segmentation</p>
+    </div>
+    <div class="card">
+      <h3>Strategy & Storytelling</h3>
+      <p>Data Visualization · Consumer Insights</p>
+      <p>Marketing Strategy · Business Recommendations</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="eyebrow">04 / Contact</div>
+  <h2>Let's connect.</h2>
+  <p class="intro">
+    I'm interested in opportunities in marketing analytics,
+    consumer insights, retail media, and advertising technology.
+  </p>
+  <p>Contact information coming soon.</p>
+</section>
+
+<footer>
+  © 2026 Isabelle Zhang
+</footer>
+
+</body>
+</html>
